@@ -239,8 +239,9 @@ button:disabled {
 <ul>
   <li>本ページの利用規約に同意すること。</li>
   <li>Instagramのノートに主催者をメンションすること。</li>
-  <li>ノートには「大好き」または「こいつなんかやってるよ」など、主催者へのメッセージを投稿すること。</li>
+  <li>ノートにはすごいことやってるやつおる。的なことを記入して投稿すること。</li>
   <li>恋人がいる方は、投稿について相手への配慮を忘れないこと。</li>
+  <li>めんどくさかったらやらなくてもいいこと。</li>
   <li>本ページの最終画面をスクリーンショットし、主催者のInstagramアカウントへDMで送信すること。</li>
 </ul>
 
@@ -411,7 +412,7 @@ function checkEligibility() {
 
   if (!reachedBottom) return;
 
-  if (elapsed < 10000) {
+  if (elapsed < 30000) {
     warning.classList.remove("hidden");
     return;
   }
