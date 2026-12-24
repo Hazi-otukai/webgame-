@@ -1,277 +1,449 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AURA | Modern Select Shop</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,400&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg-color: #0f1115;
-      --card-bg: #161920;
-      --accent-color: #d4af37;
-      --text-main: #e6e8ec;
-      --text-muted: #8c92a0;
-      --border-color: rgba(255, 255, 255, 0.08);
-      --font-en: 'Cormorant Garamond', serif;
-      --font-ja: 'Noto Sans JP', sans-serif;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>CHRISTMAS PRESENT 2026</title>
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<style>
+* { box-sizing: border-box; }
 
-    body {
-      background-color: var(--bg-color);
-      color: var(--text-main);
-      font-family: var(--font-ja);
-      font-weight: 300;
-      line-height: 1.6;
-      letter-spacing: 0.05em;
-    }
+body {
+  margin: 0;
+  background: #101010;
+  color: #f7f1e5;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
 
-    a {
-      color: inherit;
-      text-decoration: none;
-      transition: opacity 0.3s ease;
-    }
+.container {
+  max-width: 480px;
+  margin: auto;
+  padding: 25px 20px 45px;
+}
 
-    a:hover {
-      opacity: 0.7;
-    }
+.header {
+  text-align: center;
+  padding: 35px 5px;
+  border-bottom: 1px solid #806c42;
+}
 
-    /* --- Header --- */
-    header {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      padding: 24px 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: rgba(15, 17, 21, 0.85);
-      backdrop-filter: blur(10px);
-      z-index: 100;
-      border-bottom: 1px solid var(--border-color);
-    }
+.small {
+  color: #c8a96b;
+  letter-spacing: 4px;
+  font-size: 10px;
+}
 
-    .logo {
-      font-family: var(--font-en);
-      font-size: 1.8rem;
-      letter-spacing: 0.2em;
-      font-weight: 400;
-    }
+h1 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  color: #e3c17e;
+  margin: 17px 0 8px;
+}
 
-    nav ul {
-      display: flex;
-      gap: 32px;
-      list-style: none;
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-    }
+.subtitle {
+  font-size: 11px;
+  color: #aaa;
+  letter-spacing: 2px;
+}
 
-    /* --- Hero Section --- */
-    .hero {
-      height: 90vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 0 20px;
-      background: radial-gradient(circle at center, rgba(30, 35, 45, 0.6) 0%, var(--bg-color) 70%);
-      margin-top: 60px;
-    }
+.card {
+  background: #191919;
+  border: 1px solid #50442e;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 24px;
+}
 
-    .hero-subtitle {
-      font-family: var(--font-en);
-      font-style: italic;
-      color: var(--accent-color);
-      font-size: 1.2rem;
-      margin-bottom: 12px;
-    }
+h2 {
+  font-size: 17px;
+  color: #dfbf7c;
+}
 
-    .hero-title {
-      font-family: var(--font-en);
-      font-size: clamp(2.5rem, 6vw, 5rem);
-      font-weight: 300;
-      letter-spacing: 0.1em;
-      line-height: 1.1;
-      margin-bottom: 24px;
-    }
+p, li {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #d0ccc4;
+}
 
-    .hero-desc {
-      max-width: 480px;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 40px;
-    }
+.product {
+  width: 100%;
+  border-radius: 9px;
+  margin-top: 15px;
+}
 
-    .btn {
-      display: inline-block;
-      padding: 14px 36px;
-      border: 1px solid var(--text-main);
-      font-size: 0.8rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      transition: all 0.3s ease;
-    }
+.product-name {
+  text-align: center;
+  font-size: 20px;
+  color: #e3c17e;
+  font-weight: bold;
+}
 
-    .btn:hover {
-      background-color: var(--text-main);
-      color: var(--bg-color);
-    }
+.gold {
+  color: #dfbf7c;
+}
 
-    /* --- Products Section --- */
-    .section-title {
-      text-align: center;
-      padding: 80px 0 40px;
-    }
+.scroll-area {
+  height: 380px;
+  overflow-y: auto;
+  padding: 0 8px 15px 0;
+  border-bottom: 1px solid #50442e;
+}
 
-    .section-title h2 {
-      font-family: var(--font-en);
-      font-size: 2rem;
-      font-weight: 300;
-      letter-spacing: 0.15em;
-    }
+.scroll-area::-webkit-scrollbar {
+  width: 4px;
+}
 
-    .products {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 5% 100px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 40px;
-    }
+.scroll-area::-webkit-scrollbar-thumb {
+  background: #a58a54;
+  border-radius: 5px;
+}
 
-    .product-card {
-      background-color: var(--card-bg);
-      border: 1px solid var(--border-color);
-      overflow: hidden;
-      transition: transform 0.4s ease, border-color 0.4s ease;
-    }
+.check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 22px;
+  font-size: 13px;
+  line-height: 1.7;
+}
 
-    .product-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(212, 175, 55, 0.4);
-    }
+.check input {
+  accent-color: #c5a35e;
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
 
-    .product-img {
-      width: 100%;
-      height: 360px;
-      object-fit: cover;
-      display: block;
-      filter: brightness(0.9);
-      transition: filter 0.3s ease;
-    }
+button {
+  width: 100%;
+  border: none;
+  padding: 17px;
+  margin-top: 20px;
+  border-radius: 7px;
+  background: #b69a61;
+  color: #15120c;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
 
-    .product-card:hover .product-img {
-      filter: brightness(1);
-    }
+button:disabled {
+  background: #49443a;
+  color: #999;
+  cursor: not-allowed;
+}
 
-    .product-info {
-      padding: 20px;
-    }
+.hidden { display: none !important; }
 
-    .product-category {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 6px;
-    }
+.warning {
+  text-align: center;
+  color: #e6a5a5;
+  font-size: 13px;
+  margin-top: 15px;
+}
 
-    .product-name {
-      font-size: 1rem;
-      font-weight: 400;
-      margin-bottom: 12px;
-    }
+.success {
+  text-align: center;
+  padding-top: 45px;
+}
 
-    .product-price {
-      font-family: var(--font-en);
-      font-size: 1.1rem;
-      color: var(--accent-color);
-    }
+.big {
+  font-size: 55px;
+  margin: 25px 0;
+}
 
-    /* --- Footer --- */
-    footer {
-      border-top: 1px solid var(--border-color);
-      padding: 40px 5%;
-      text-align: center;
-      font-size: 0.75rem;
-      color: var(--text-muted);
-    }
+.instruction {
+  border: 1px solid #a58a54;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+  background: #191919;
+  text-align: left;
+}
 
-    @media (max-width: 768px) {
-      nav { display: none; }
-      .hero { height: 75vh; }
-    }
-  </style>
+.dm {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  background: #b69a61;
+  color: #15120c;
+  padding: 17px;
+  border-radius: 7px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.footer {
+  text-align: center;
+  font-size: 10px;
+  color: #777;
+  margin-top: 45px;
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <div class="logo">AURA</div>
-    <nav>
-      <ul>
-        <li><a href="#new">New Arrivals</a></li>
-        <li><a href="#collection">Collection</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#cart">Cart (0)</a></li>
-      </ul>
-    </nav>
-  </header>
+<div class="container">
 
-  <main>
-    <section class="hero">
-      <p class="hero-subtitle">Essence of Minimalism</p>
-      <h1 class="hero-title">Timeless Objects<br>for Daily Life</h1>
-      <p class="hero-desc">洗練された造形美と静寂を日常に。厳選されたインテリア・アクセサリーを展開するセレクトショップ。</p>
-      <a href="#collection" class="btn">View Collection</a>
-    </section>
+<header class="header">
+  <div class="small">SPECIAL EVENT 2026</div>
+  <h1>CHRISTMAS</h1>
+  <div class="subtitle">PRESENT CAMPAIGN</div>
+  <p>🎄 Christmas Limited Event 🎄</p>
+</header>
 
-    <div class="section-title" id="collection">
-      <h2>FEATURED ITEMS</h2>
-    </div>
+<main id="termsPage">
 
-    <section class="products">
-      <div class="product-card">
-        <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=600&q=80" alt="Ceramic Vase" class="product-img">
-        <div class="product-info">
-          <p class="product-category">Homeware</p>
-          <h3 class="product-name">Minimalist Ceramic Vase</h3>
-          <p class="product-price">¥12,800</p>
-        </div>
-      </div>
+<div class="card">
 
-      <div class="product-card">
-        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80" alt="Fragrance Candle" class="product-img">
-        <div class="product-info">
-          <p class="product-category">Fragrance</p>
-          <h3 class="product-name">Botanical Soy Candle</h3>
-          <p class="product-price">¥6,500</p>
-        </div>
-      </div>
+  <div class="small">SPECIAL PRESENT</div>
+  <h2>今回のプレゼント</h2>
 
-      <div class="product-card">
-        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80" alt="Glassware" class="product-img">
-        <div class="product-info">
-          <p class="product-category">Tableware</p>
-          <h3 class="product-name">Handblown Amber Glass</h3>
-          <p class="product-price">¥4,200</p>
-        </div>
-      </div>
-    </section>
-  </main>
+  <img
+    class="product"
+    src="https://placehold.co/600x400/eeeeee/222222?text=AIR+FORCE+1+WHITE"
+    alt="AIR FORCE 1 WHITE">
 
-  <footer>
-    <p>&copy; 2026 AURA. All rights reserved.</p>
-  </footer>
+  <div class="product-name">AIR FORCE 1 WHITE</div>
+
+  <p>
+    今回のクリスマスプレゼント企画では、
+    NIKE AIR FORCE 1 WHITEを1名様にプレゼントします。
+  </p>
+
+</div>
+
+<div class="card">
+
+<h2>利用規約・注意事項</h2>
+
+<p>
+本企画に参加される方は、以下の内容を最後までご確認ください。
+</p>
+
+<div class="scroll-area" id="scrollArea">
+
+<h2>第1条　参加資格</h2>
+
+<ul>
+  <li>参加可能年齢に制限はありません。</li>
+  <li>本企画の規約および注意事項を守れる方。</li>
+  <li>InstagramのDMで連絡が取れる方。</li>
+</ul>
+
+<h2>第2条　参加条件</h2>
+
+<ul>
+  <li>本ページの利用規約に同意すること。</li>
+  <li>Instagramのノートに主催者をメンションすること。</li>
+  <li>ノートには「大好き」または「こいつなんかやってるよ」など、主催者へのメッセージを投稿すること。</li>
+  <li>恋人がいる方は、投稿について相手への配慮を忘れないこと。</li>
+  <li>本ページの最終画面をスクリーンショットし、主催者のInstagramアカウントへDMで送信すること。</li>
+</ul>
+
+<h2>第3条　応募回数</h2>
+
+<ul>
+  <li>応募は1人につき1回限りです。</li>
+  <li>複数アカウントなどによる重複応募は禁止します。</li>
+  <li>不正な応募が確認された場合、参加資格を無効とする場合があります。</li>
+</ul>
+
+<h2>第4条　抽選・当選発表</h2>
+
+<ul>
+  <li>当選者は主催者による抽選で決定します。</li>
+  <li>当選発表は2026年12月26日 午前0時を予定しています。</li>
+  <li>発表方法は主催者のInstagramを通じて行います。</li>
+  <li>抽選結果に関する個別のお問い合わせには対応できない場合があります。</li>
+</ul>
+
+<h2>第5条　景品・発送について</h2>
+
+<ul>
+  <li>景品はNIKE AIR FORCE 1 WHITEです。</li>
+  <li>景品のサイズは当選者本人に確認します。</li>
+  <li>サイズ確認および配送先の確認後、1〜2週間以内を目安に発送します。</li>
+  <li>希望サイズの在庫状況によっては、発送までに時間がかかる場合があります。</li>
+  <li>当選者は正確な配送情報を提供してください。</li>
+</ul>
+
+<h2>第6条　個人情報の取り扱い</h2>
+
+<ul>
+  <li>取得した個人情報は、本企画の運営および景品発送の目的に限って使用します。</li>
+  <li>配送に必要な情報は、発送業務に必要な範囲でのみ取り扱います。</li>
+  <li>個人情報を不必要に第三者へ提供しません。ただし、配送業者など発送に必要な提供は除きます。</li>
+  <li>企画終了後、不要になった個人情報は適切に削除します。</li>
+</ul>
+
+<h2>第7条　禁止事項</h2>
+
+<ul>
+  <li>虚偽の情報による応募。</li>
+  <li>他人になりすました応募。</li>
+  <li>企画の運営を妨害する行為。</li>
+  <li>その他、主催者が不適切と判断する行為。</li>
+</ul>
+
+<h2>第8条　企画の変更・中止</h2>
+
+<p>
+やむを得ない事情により、企画内容の変更または中止を行う場合があります。
+その場合はInstagramを通じてお知らせします。
+</p>
+
+<h2>第9条　免責事項</h2>
+
+<p>
+本企画は主催者が独自に実施するものであり、InstagramおよびNIKEとは関係ありません。
+</p>
+
+<p>
+参加者は本規約を確認し、自身の意思で参加するものとします。
+</p>
+
+<p class="gold">
+最後までお読みいただきありがとうございます。
+</p>
+
+<!-- 同意欄はスクロール領域の最下部 -->
+<label class="check">
+  <input type="checkbox" id="agree" disabled>
+  <span>
+    利用規約および注意事項をすべて確認し、同意します。
+  </span>
+</label>
+
+<div id="warning" class="warning hidden">
+  ちゃんと読んでね❤️
+</div>
+
+</div>
+
+<button id="nextButton" disabled>
+  同意して次へ
+</button>
+
+</div>
+</main>
+
+<main id="successPage" class="hidden">
+
+<div class="success">
+
+  <div class="small">REGISTRATION GUIDE</div>
+
+  <div class="big">🎄</div>
+
+  <h2>THANK YOU!</h2>
+
+  <p>
+    規約への同意が完了しました。
+  </p>
+
+  <div class="instruction">
+
+    <h2>最後のステップ</h2>
+
+    <p>
+      <strong>STEP 1</strong><br>
+      この画面をスクリーンショットしてください。
+    </p>
+
+    <p>
+      <strong>STEP 2</strong><br>
+      主催者のInstagramアカウントへDMで送信してください。
+    </p>
+
+    <p>
+      <strong>STEP 3</strong><br>
+      Instagramノートへの投稿も確認できる状態にしてください。
+    </p>
+
+    <p class="gold">
+      DMの確認をもって受付完了となります。
+    </p>
+
+  </div>
+
+  <a class="dm"
+     href="https://www.instagram.com/"
+     target="_blank"
+     rel="noopener noreferrer">
+    OPEN INSTAGRAM
+  </a>
+
+  <p style="font-size:11px; margin-top:25px;">
+    ※この画面の表示だけでは応募受付は完了しません。
+  </p>
+
+</div>
+
+</main>
+
+<footer class="footer">
+  CHRISTMAS PRESENT 2026<br>
+  PRIVATE EVENT
+</footer>
+
+</div>
+
+<script>
+const startTime = Date.now();
+
+const area = document.getElementById("scrollArea");
+const agree = document.getElementById("agree");
+const button = document.getElementById("nextButton");
+const warning = document.getElementById("warning");
+
+let reachedBottom = false;
+
+function checkEligibility() {
+  const elapsed = Date.now() - startTime;
+
+  reachedBottom =
+    area.scrollTop + area.clientHeight >=
+    area.scrollHeight - 5;
+
+  if (!reachedBottom) return;
+
+  if (elapsed < 10000) {
+    warning.classList.remove("hidden");
+    return;
+  }
+
+  warning.classList.add("hidden");
+  agree.disabled = false;
+}
+
+area.addEventListener("scroll", checkEligibility);
+
+setInterval(() => {
+  if (reachedBottom && agree.disabled) {
+    checkEligibility();
+  }
+}, 250);
+
+agree.addEventListener("change", () => {
+  button.disabled = !agree.checked;
+});
+
+button.addEventListener("click", () => {
+  if (!agree.checked) return;
+
+  document.getElementById("termsPage")
+    .classList.add("hidden");
+
+  document.getElementById("successPage")
+    .classList.remove("hidden");
+
+  window.scrollTo(0, 0);
+});
+</script>
 
 </body>
 </html>
